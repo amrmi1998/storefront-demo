@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>متجر تجريبي — Storefront Demo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand">متجر<span>نا</span></div>
+  <nav class="filters" id="filters" aria-label="تصنيفات"></nav>
+  <button class="cart-btn" id="cartBtn" aria-label="سلة التسوق">
+    السلة <span class="cart-count" id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>منتجات مختارة بعناية</h1>
+    <p>واجهة متجر عربية تجريبية — تصفح، صفِّ حسب التصنيف، وأضف للسلة.</p>
+  </section>
+  <section class="grid" id="grid" aria-live="polite"></section>
+</main>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <h2>سلة التسوق</h2>
+    <button id="closeDrawer" aria-label="إغلاق">✕</button>
+  </div>
+  <ul class="cart-items" id="cartItems"></ul>
+  <div class="drawer-foot">
+    <div class="total"><span>الإجمالي</span><strong id="cartTotal">٠ ج.م</strong></div>
+    <button class="checkout" id="checkoutBtn">إتمام الطلب (تجريبي)</button>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+
+<footer>Demo by Amr Mohamed Ibrahim — Full-Stack Developer &amp; Designer</footer>
+<script src="app.js"></script>
+</body>
+</html>
